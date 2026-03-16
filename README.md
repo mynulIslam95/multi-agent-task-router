@@ -14,4 +14,4 @@ python multi_agent_task_router.py
 
 ## Program Output
 
-![Program Output](images/program_output.png)
+![Program Output](image/program_output.png)
